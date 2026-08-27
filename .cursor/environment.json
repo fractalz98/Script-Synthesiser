@@ -1,0 +1,14 @@
+{
+  "name": "Script Synthesiser",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "npm start",
+      "description": "Script Synthesiser web UI on http://localhost:3000. It proxies to an LM Studio (OpenAI-compatible) server at LM_STUDIO_BASE_URL (default http://localhost:1234); point that at a running LM Studio endpoint for live model responses."
+    }
+  ],
+  "ports": [
+    { "name": "web", "port": 3000 }
+  ]
+}
